@@ -6,9 +6,11 @@
 .project
 .settings/
 
-# build output
-out/
-bin/
+# Build output and local database
+/out/
+/bin/
+/target/
+/data/
 
 # OS files
 .DS_Store

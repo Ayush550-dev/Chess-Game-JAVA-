@@ -1,5 +1,7 @@
 package chess;
 import java.util.HashMap;
+import java.util.ArrayList;
+import java.util.List;
 
 public class MatchManager {
 	private HashMap<Integer, Match> matches = new HashMap<Integer, Match>();
@@ -14,6 +16,9 @@ public class MatchManager {
 
 	public synchronized Match getMatch(int id) {
 		return matches.get(id);
+	}
+	public synchronized List<Match> getAllMatches() {
+		return new ArrayList<Match>(matches.values());
 	}
 	public synchronized void removeMatch(int id) {
 		matches.remove(id);
